@@ -1,0 +1,19 @@
+# env files with secrets
+.env
+*.env
+
+# compiled binaries
+backend/*.exe
+backend/api
+backend/worker
+
+# logs
+*.log
+*.err
+
+# frontend build
+frontend/dist/
+frontend/node_modules/
+
+# cloudflare
+cf-*.log
